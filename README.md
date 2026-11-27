@@ -27,6 +27,7 @@ Repositório da disciplina A&D (Terceiro semestre)
 | 108 | Convert Sorted Array to BST | [Visualizar](./Leetcode/Easy/SortedArrayToBST/) |
 | 110 | Balanced Binary Tree | [Visualizar](./Leetcode/Easy/BalancedBinaryTree/) |
 | 111 | Minimum Depth of Binary Tree | [Visualizar](./Leetcode/Easy/MinimunDepth/) |
+| 112 | Path Sum | [visualizar](./Leetcode/Easy/PathSum/) |
 | 121 | Best Time to Buy and Sell Stock | [Visualizar](./Leetcode/Easy/BestTimeToBuy/) |
 | 125 | Valid Palindrome | [Visualizar](./Leetcode/Easy/ValidPalindrome/) |
 | 136 | Single Number | [Visualizar](./Leetcode/Easy/SingleNumber/) |
@@ -46,7 +47,7 @@ Repositório da disciplina A&D (Terceiro semestre)
 | 344 | Reverse String | [Visualizar](./Leetcode/Easy/ReverseString/) |
 | 485 | Max Consecutive Ones | [Visualizar](./Leetcode/Easy/MaxConsecutiveOnes/) |
 | 509 | Fibonacci Number | [Visualizar](./Leetcode/Easy/fibonnaci/) |
-| 543 | Diamter of Binary Tree | [Visualizar](./Leetcode/Easy/DiameterOfBinaryTree/) |
+| 543 | Diameter of Binary Tree | [Visualizar](./Leetcode/Easy/DiameterOfBinaryTree/) |
 | 617 | Merge Two Binary Trees | [Visualizar](./Leetcode/Easy/MergeTwoBinaryTrees/)
 | 700 | Search in a Binary Search Tree | [Visualizar](./Leetcode/Easy/SearchBST/) |
 | 860 | Lemonade Change | [Visualizar](./Leetcode/Easy/Lemonade/) |
